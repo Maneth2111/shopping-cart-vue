@@ -1,16 +1,13 @@
 <script setup lang="ts">
-import Navbar from './components/layout/Navbar.vue';
-import HomeView from './views/HomeView.vue';
-
-
+import Navbar from './components/layout/Navbar.vue'
 </script>
 
 <template>
   <div>
-  <Navbar/>
+    <Navbar />
   </div>
-  <main>
-  <HomeView/>
+  <main class="min-h-screen bg-gray-50">
+    <RouterView />
   </main>
 </template>
 

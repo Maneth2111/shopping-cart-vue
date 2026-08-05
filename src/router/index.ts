@@ -1,6 +1,5 @@
 import { createRouter, createWebHistory, type RouteRecordRaw } from 'vue-router'
 
-
 const routes: RouteRecordRaw[] = [
   {
     path: '/',
@@ -10,23 +9,28 @@ const routes: RouteRecordRaw[] = [
   {
     path: '/shop',
     name: 'shop',
+    component: () => import('../views/ShopView.vue')
+  },
+  {
+    path: '/categories',
+    name: 'categories',
     component: () => import('../views/HomeView.vue')
   },
   {
-    path: '/shop',
-    name: 'shop',
+    path: '/contact',
+    name: 'contact',
     component: () => import('../views/HomeView.vue')
   },
   {
-    path: '/shop',
-    name: 'shop',
+    path: '/about',
+    name: 'about',
     component: () => import('../views/HomeView.vue')
-  },
-
+  }
 ]
+
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
-  routes: [],
+  routes
 })
 
 export default router
